@@ -1,0 +1,71 @@
+# ============ Datasets & large archives ============
+data
+archive
+*.tar
+*.tar.gz
+*.zip
+*.gz
+*.pt
+
+# ============ Generated research arrays & raw exports ============
+/gpt/**/*.npz
+/gpt/v2_runs/stage1_real_cache_verification/raw/*.csv
+/gpt/v4_1/r0_*/base_chunks.csv
+/gpt/v4_1/r0_*/orientation_chunks.csv
+
+# ============ Logs & temp text outputs ============
+*.txt
+*.log
+
+# ============ Python artifacts ============
+__pycache__
+*.py[cod]
+*$py.class
+*.so
+.Python
+env
+venv
+ENV
+/.venv
+/.venv-*
+build
+dist
+*.egg-info
+*.egg
+
+# ============ IDE / editors / cloud spaces ============
+# (no trailing slashes: these are symlinks in this studio)
+.cursor-server
+.vscode-server
+.windsurf-server
+.vscode
+.idea
+.ipython
+.jupyter
+.lightning_studio
+.lightningignore
+/.agents
+/.codex
+
+# ============ System / shell / env configs ============
+.bashrc
+.zshrc
+.zsh_history
+.zcompdump
+.zcompdump*
+.profile
+/.gitconfig
+.hushlogin
+.sudo_as_admin_successful
+.vimrc
+.cache
+.local
+.config
+.ssh
+.docker
+.nv
+.nvm
+.oh-my-zsh
+.condarc
+.DS_Store
+Thumbs.db
